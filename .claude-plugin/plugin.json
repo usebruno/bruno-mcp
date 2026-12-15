@@ -1,0 +1,25 @@
+{
+  "name": "bruno",
+  "displayName": "Bruno",
+  "version": "0.1.0",
+  "description": "Discover, inspect, edit, and run your Bruno API collections from Claude. Requests, folders, and environments stay as plain files on your machine.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Bruno",
+    "url": "https://www.usebruno.com"
+  },
+  "homepage": "https://github.com/usebruno/bruno-mcp",
+  "repository": "https://github.com/usebruno/bruno-mcp",
+  "documentationUrl": "https://github.com/usebruno/bruno-mcp#readme",
+  "supportUrl": "https://github.com/usebruno/bruno-mcp/issues",
+  "license": "MIT",
+  "keywords": [
+    "bruno",
+    "api",
+    "api-testing",
+    "http",
+    "rest",
+    "graphql",
+    "collections"
+  ]
+}

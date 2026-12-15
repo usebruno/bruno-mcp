@@ -1,0 +1,17 @@
+{
+  "name": "bruno",
+  "owner": {
+    "name": "Bruno",
+    "url": "https://www.usebruno.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugins from the Bruno team."
+  },
+  "plugins": [
+    {
+      "name": "bruno",
+      "source": "./",
+      "description": "Discover, inspect, edit, and run your Bruno API collections from Claude."
+    }
+  ]
+}

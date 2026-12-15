@@ -33,6 +33,18 @@ To skip the prompt, e.g. in a script: `npx @usebruno/mcp setup --all` or `npx @u
 
 ### Claude Code
 
+#### As a plugin
+
+```text
+/plugin install bruno --marketplace usebruno/bruno-mcp
+```
+
+This repository is also a Claude Code plugin marketplace. The plugin registers the `bruno` MCP server, which runs `npx -y @usebruno/mcp@<version>` pinned to the release the plugin was published with. Run `/mcp` to check that it is connected.
+
+**What the plugin runs:** one local stdio process, the `@usebruno/mcp` package from npm (downloaded by `npx` on first start). It reads and writes the Bruno collections it discovers (see [Collection discovery](#collection-discovery)) and sends HTTP requests only when `execute_request` or `run_collection` is called, to the URLs defined in your collections. It sends no telemetry.
+
+#### As an MCP server
+
 ```bash
 claude mcp add bruno -- npx -y @usebruno/mcp
 # optional: pin a collection

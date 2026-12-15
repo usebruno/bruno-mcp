@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bruno": {
+      "command": "npx",
+      "args": ["-y", "@usebruno/mcp@0.1.0"]
+    }
+  }
+}
