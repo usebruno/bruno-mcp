@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "bruno",
-      "source": "./",
+      "source": "./plugins/bruno",
       "description": "Discover, inspect, edit, and run your Bruno API collections from Claude."
     }
   ]

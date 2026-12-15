@@ -8,8 +8,8 @@ const readJson = (file: string) => JSON.parse(fs.readFileSync(path.join(root, fi
 
 describe('Claude Code plugin manifest', () => {
   const pkg = readJson('package.json');
-  const plugin = readJson('.claude-plugin/plugin.json');
-  const mcp = readJson('.mcp.json');
+  const plugin = readJson('plugins/bruno/.claude-plugin/plugin.json');
+  const mcp = readJson('plugins/bruno/.mcp.json');
 
   it('has the same version as package.json', () => {
     expect(plugin.version).toBe(pkg.version);
